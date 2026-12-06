@@ -1,0 +1,25 @@
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - Casks/session-logbook.rb
+
+jobs:
+  lint-test:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check cask style
+        run: brew style Casks/session-logbook.rb
+      - name: Install cask
+        run: |
+          brew tap MilosRandelovic/session-logbook
+          brew trust MilosRandelovic/session-logbook
+          cp Casks/session-logbook.rb "$(brew --repository MilosRandelovic/session-logbook)/Casks/session-logbook.rb"
+          brew install --cask session-logbook
+      - name: Verify installed artifacts
+        run: |
+          test -d /Applications/SessionLogbook.app
+          command -v session-logbook-mcp
