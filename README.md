@@ -1,2 +1,29 @@
 # homebrew-session-logbook
-Homebrew formula for SessionLogbook
+
+Homebrew tap for [Session Logbook](https://github.com/MilosRandelovic/session-logbook), a native macOS app that organizes in-progress work by theme, repository, and responsible coding session.
+
+## Install
+
+```sh
+brew tap MilosRandelovic/session-logbook
+brew trust MilosRandelovic/session-logbook
+brew install --cask session-logbook
+```
+
+On first launch, use Session Logbook's setup screen to install the bundled Codex, Claude Code and Grok Build integrations. They can be installed or updated later from **Session Logbook → Settings**. The desktop app does not need to stay open while sessions write to the logbook.
+
+## Update
+
+```sh
+brew upgrade --cask session-logbook
+```
+
+## Uninstall
+
+```sh
+brew uninstall --cask session-logbook
+```
+
+Add `--zap` to remove the local logbook database as well.
+
+The cask downloads `SessionLogbook.zip` from the app repository's GitHub Releases. Its version and checksum are updated automatically by that repository's release workflow.
