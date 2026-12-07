@@ -1,7 +1,7 @@
 cask "session-logbook" do
-  version "0.1.0"
+  version "1.0.0"
   # Replaced by SessionLogbook's release workflow when the release artifact is built.
-  sha256 "a518f1531c572cf21c93dab843850261e4a733fa484f6c4a24fb4be640d59e1e"
+  sha256 "a7997941b974cfe9b68d84766273c8d61684beba3b6e6ea74a065d791127ef2a"
 
   url "https://github.com/MilosRandelovic/session-logbook/releases/download/v#{version}/SessionLogbook.zip"
   name "Session Logbook"
