@@ -15,8 +15,8 @@ cask "session-logbook" do
 
   depends_on macos: :sonoma
 
-  app "SessionLogbook.app"
-  binary "#{appdir}/SessionLogbook.app/Contents/MacOS/session-logbook-mcp"
+  app "Session Logbook.app"
+  binary "#{appdir}/Session Logbook.app/Contents/MacOS/session-logbook-mcp"
 
   uninstall quit: "com.milosrandelovic.sessionlogbook"
 

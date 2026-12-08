@@ -21,5 +21,5 @@ jobs:
           brew install --cask session-logbook
       - name: Verify installed artifacts
         run: |
-          test -d /Applications/SessionLogbook.app
+          test -d "/Applications/Session Logbook.app"
           command -v session-logbook-mcp
