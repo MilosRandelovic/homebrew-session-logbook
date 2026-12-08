@@ -1,7 +1,7 @@
 cask "session-logbook" do
-  version "1.0.0"
+  version "1.0.1"
   # Replaced by SessionLogbook's release workflow when the release artifact is built.
-  sha256 "a7997941b974cfe9b68d84766273c8d61684beba3b6e6ea74a065d791127ef2a"
+  sha256 "e20153e90ca6d3258a2f5d3fcc65b8e0204b1fd408ff53d4e05a9c1466977b72"
 
   url "https://github.com/MilosRandelovic/session-logbook/releases/download/v#{version}/SessionLogbook.zip"
   name "Session Logbook"
@@ -15,8 +15,8 @@ cask "session-logbook" do
 
   depends_on macos: :sonoma
 
-  app "SessionLogbook.app"
-  binary "#{appdir}/SessionLogbook.app/Contents/MacOS/session-logbook-mcp"
+  app "Session Logbook.app"
+  binary "#{appdir}/Session Logbook.app/Contents/MacOS/session-logbook-mcp"
 
   uninstall quit: "com.milosrandelovic.sessionlogbook"
 
