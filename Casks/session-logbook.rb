@@ -21,4 +21,10 @@ cask "session-logbook" do
   uninstall quit: "com.milosrandelovic.sessionlogbook"
 
   zap trash: "~/Library/Application Support/SessionLogbook"
+
+  caveats <<~EOS
+    To connect coding agents, open Session Logbook and install its Codex,
+    Claude Code and Grok Build integrations when it offers, or later from
+    Session Logbook → Settings.
+  EOS
 end
