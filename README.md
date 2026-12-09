@@ -15,8 +15,11 @@ On first launch, use Session Logbook's setup screen to install the bundled Codex
 ## Update
 
 ```sh
+brew update
 brew upgrade --cask session-logbook
 ```
+
+Homebrew refreshes taps only once a day by default, so `brew update` first makes sure `brew upgrade` sees a version the tap has offered since Homebrew last refreshed it.
 
 ## Uninstall
 
