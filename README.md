@@ -19,7 +19,7 @@ brew update
 brew upgrade --cask session-logbook
 ```
 
-Homebrew refreshes taps only once a day by default, so `brew update` first makes sure `brew upgrade` sees a version the tap has offered since Homebrew last refreshed it.
+`brew upgrade` refreshes taps on its own only when a day has passed since the last refresh (`HOMEBREW_AUTO_UPDATE_SECS`, 86400 seconds by default), so `brew update` first makes sure `brew upgrade` sees a version the tap has offered since Homebrew last refreshed it.
 
 ## Uninstall
 
